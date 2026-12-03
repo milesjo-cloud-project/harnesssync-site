@@ -20,6 +20,7 @@ jobs:
           python-version: "3.12"
       # The offline demo, ZIP and service worker are generated from the pages.
       - run: python scripts/build_demo_downloads.py --check
+      - run: pip install pytest==8.3.5 && python -m pytest -q tests
       - uses: actions/setup-node@v4
         with:
           node-version: "22"

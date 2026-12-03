@@ -31,8 +31,8 @@ files, rebuild the generated files and commit them:
 python scripts/build_demo_downloads.py
 ```
 
-CI runs `python scripts/build_demo_downloads.py --check` and the browser test in
-`tests/demo_browser.cjs` on every pull request.
+CI runs `python scripts/build_demo_downloads.py --check`, the tests in `tests/`
+and the browser test in `tests/demo_browser.cjs` on every pull request.
 
 ## History
 
